@@ -1,58 +1,61 @@
-# 👋 Hola, soy Manuel (Jarkillo)
+# 👋 Hi, I'm Manuel (Jarkillo)
 
-🎓 MBA & Máster en Data Analytics  
-💼 Data Engineer en Midway Technologies  
+🎓 MBA & Master's in Data Analytics  
+💼 Data Engineer at Midway Technologies  
 🌐 [neuralflow.es](https://neuralflow.es)
 
 ---
 
-## 🧑‍💻 Sobre mí
+## 🧑‍💻 About me
 
-Data Engineer con perfil híbrido: **negocio + datos + tecnología**.
+Data Engineer with a hybrid profile, **business + data + tech**.
 
-Mi experiencia incluye:
-- **Data Engineering**: ETL pipelines, modelado en PostgreSQL, Airflow, dbt, Docker
-- **Data Analytics & BI**: Power BI, DAX, definición de KPIs
-- **Machine Learning**: Modelos predictivos, clasificación, NLP
-- **Desarrollo**: Python, APIs, automatización de procesos
+- **Data engineering** with ETL pipelines, PostgreSQL modeling, Airflow, dbt and Docker
+- **Data analytics & BI** with Power BI, DAX and KPI definition
+- **Machine learning**, predictive models, classification and NLP
+- **Development** in Python, APIs and process automation
 
 ---
 
-## 🚀 Proyectos Destacados
+## 🚀 Featured projects
 
-### Herramientas
+### LICHEN
+- [**LICHEN**](https://uselichen.com/?utm_source=github-profile)  
+  A Windows desktop app that coordinates your Claude Code agents when you run several at once. I made it because I run a lot of agents at the same time and plain terminals stopped being enough. Free to download at [uselichen.com](https://uselichen.com/?utm_source=github-profile).
+
+### Tools
 - [**CI Guardian**](https://github.com/jarkillo/ci-guardian)  
-  Librería Python para automatizar y asegurar el flujo de trabajo de desarrollo con Claude Code.
+  Python library that automates and secures the development workflow with Claude Code.
 
-- [**Detector de Phishing**](https://github.com/jarkillo/Detector_Phishing)  
-  Aplicación en Streamlit para detectar webs fraudulentas usando modelos de ML.
+- [**Phishing Detector**](https://github.com/jarkillo/Detector_Phishing)  
+  Streamlit app that spots fraudulent websites with ML models.
 
-### Formación
-- [**Curso Data Engineering**](https://github.com/jarkillo/Curso-Data-Engineering)  
-  Curso completo de ingeniería de datos.
+### Learning
+- [**Data Engineering Course**](https://github.com/jarkillo/Curso-Data-Engineering)  
+  A complete data engineering course (in Spanish).
 
-- [**Master Desarrollo IA**](https://github.com/jarkillo/master-desarrollo-ia)  
-  Curso de desarrollo con inteligencia artificial.
+- [**AI Development Master**](https://github.com/jarkillo/master-desarrollo-ia)  
+  A course on building software with AI (in Spanish).
 
 ### Portfolio
 - [**Data Science**](https://github.com/jarkillo/Data-Science)  
-  Colección de proyectos de análisis de datos y machine learning.
+  A collection of data analysis and machine learning projects (in Spanish).
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Tech stack
 
-| Área | Tecnologías |
+| Area | Technologies |
 |------|-------------|
-| **Lenguajes** | Python, SQL, R |
+| **Languages** | Python, SQL, R |
 | **Data Engineering** | Airflow, dbt, PostgreSQL, Docker |
 | **BI** | Power BI, DAX |
-| **ML/IA** | Scikit-learn, Pandas, LLMs |
-| **Otros** | Git, Linux, APIs REST |
+| **ML/AI** | Scikit-learn, Pandas, LLMs |
+| **Other** | Git, Linux, REST APIs |
 
 ---
 
-## 📫 Contacto
+## 📫 Contact
 - 🌐 [neuralflow.es](https://neuralflow.es)
 - 💼 [LinkedIn](https://www.linkedin.com/in/manuel-lopez-data/)
 - 📧 jarkoarenal@gmail.com
